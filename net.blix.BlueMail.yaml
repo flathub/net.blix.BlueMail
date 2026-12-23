@@ -54,9 +54,9 @@ modules:
         filename: BlueMail.snap
         only-arches: [x86_64]
         url: 
-          https://api.snapcraft.io/api/v1/snaps/download/ZVlj0qw0GOFd5JgTfL8kk2Y5eIG1IpiH_223.snap
-        sha256: 5b2c6fb3dde33957a905d8cd42051903ad72ae45375a0a023105584856e772ac
-        size: 221220864
+          https://api.snapcraft.io/api/v1/snaps/download/ZVlj0qw0GOFd5JgTfL8kk2Y5eIG1IpiH_225.snap
+        sha256: 41fa64304dfe1f04d22dd431e8209214b03ca8134d6c76b536cdbf46a9434cf7
+        size: 221368320
         x-checker-data:
           type: snapcraft
           name: bluemail
